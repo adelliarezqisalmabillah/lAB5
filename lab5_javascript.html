@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mengenal JavaScript</title>
+</head>
+<body>
+    <h1>Pengenalan JavaScript</h1>
+    <h3>Contoh document.write dan console.log</h3>
+
+    <script>
+        document.write("Hello World<br>");
+        console.log("Hello World");
+    </script>
+</body>
+</html>
+
+<html>
+<head>
+  <title>alert box</title>
+</head>
+<body>
+  <script>
+    window.alert("Ini merupakan pesan untuk anda");
+  </script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>skrip javascript</title>
+</head>
+<body>
+  percobaan memakai javascript:<br>
+  <script>
+    document.write("selamat mencoba javascript<br>");
+    document.write("semoga sukses!");
+  </script>
+</body>
+</html>
+
+<html>
+<head>
+    <tittle language = "javascript">
+<!--
+        var nama = promt("siapa nama anda?", "masukan nama anda");
+        document.write("hai, + nama");
+// -->
+</script>
+</body>
+</html>
+
+<html>
+<head>
+    <tittle>contoh program javascript</tittle>
+    <script language="javascript">
+        function pesan(){
+            alert ("memanggil javascript lewat body onload")
+        }
+    </script>
+</head>
+<body onload=pesan()>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Contoh Program JavaScript</title>
+  <script>
+    function test(val1, val2) {
+      document.write("<br>Perkalian : " + val1 * val2 + "<br>");
+      document.write("Pembagian : " + val1 / val2 + "<br>");
+      document.write("Penjumlahan : " + (val1 + val2) + "<br>");
+      document.write("Pengurangan : " + (val1 - val2) + "<br>");
+      document.write("Modulus : " + (val1 % val2) + "<br>");
+    }
+  </script>
+</head>
+<body>
+  <h2>Dasar Pemrograman di JavaScript</h2>
+  Operasi dasar aritmatika:<br><br>
+  <input type="button" name="button1" value="Hitung" onclick="test(9, 4)">
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Contoh if-else</title>
+</head>
+<body>
+  <script>
+    var nilai = prompt("Masukkan nilai (0-100): ", 0);
+    var hasil = "";
+
+    if (nilai >= 60) {
+      hasil = "Lulus";
+    } else {
+      hasil = "Tidak lulus";
+    }
+
+    document.write("Hasil: " + hasil);
+  </script>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Contoh Program JavaScript</title>
+  <script>
+    function test() {
+      var val1 = window.prompt("Input nilai (1-5):");
+      switch (val1) {
+        case "1":
+          document.write("Bilangan satu");
+          break;
+        case "2":
+          document.write("Bilangan dua");
+          break;
+        case "3":
+          document.write("Bilangan tiga");
+          break;
+        case "4":
+          document.write("Bilangan empat");
+          break;
+        case "5":
+          document.write("Bilangan lima");
+          break;
+        default:
+          document.write("Bilangan lainnya");
+      }
+    }
+  </script>
+</head>
+<body>
+  <h2>Penggunaan Operator Switch</h2>
+  <p>Klik tombol di bawah, lalu masukkan angka 1–5:</p>
+  <input type="button" name="button1" value="Switch" onclick="test()">
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Form Input - Bilangan Genap/Ganjil</title>
+  <script>
+    function test() {
+      var val1 = document.kirim.T1.value;
+      if (val1 % 2 == 0) {
+        document.kirim.T2.value = "Bilangan genap";
+      } else {
+        document.kirim.T2.value = "Bilangan ganjil";
+      }
+    }
+  </script>
+</head>
+<body>
+  <form name="kirim" method="post">
+    <p>BIL: <input type="text" name="T1" size="20"></p>
+    <p>MERUPAKAN BIL: <input type="text" name="T2" size="20" readonly></p>
+    <p><input type="button" v
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Objek Document</title>
+  <script>
+    function ubahWarnaLB(warna) {
+      document.bgColor = warna;
+    }
+
+    function ubahWarnaLD(warna) {
+      document.fgColor = warna;
+    }
+  </script>
+</head>
+<body>
+  <h2>Form Button - Ubah Warna Halaman</h2>
+  <p>
+    <input type="button" value="Latar Belakang Hijau" onclick="ubahWarnaLB('GREEN')">
+    <input type="button" value="Latar Belakang Putih" onclick="ubahWarnaLB('WHITE')">
+  </p>
+  <p>
+    <input type="button" value="Teks Kuning" onclick="ubahWarnaLD('YELLOW')">
+    <input type="button" value="Teks Biru" onclick="ubahWarnaLD('BLUE')">
+  </p>
+
+  <script>
+    document.write("Dimodifikasi terakhir pada: " + document.lastModified);
+  </script>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Daftar Menu</title>
+  <script>
+    function hitung(ele) {
+      // Ambil nilai total saat ini
+      let total = parseInt(document.getElementById("total").value) || 0;
+      let harga = parseInt(ele.value);
+
+      // Jika checkbox dicentang, tambahkan harga
+      if (ele.checked) {
+        total += harga;
+      } else {
+        // Jika checkbox batal dicentang, kurangi harga
+        total -= harga;
+      }
+
+      // Tampilkan total ke input
+      document.getElementById("total").value = total;
+    }
+  </script>
+</head>
+<body>
+  <h3>Daftar Menu Makanan</h3>
+
+  <label>
+    <input type="checkbox" name="menu" value="15000" onclick="hitung(this)"> Ayam Goreng Rp. 15.000
+  </label><br>
+  
+  <label>
+    <input type="checkbox" name="menu" value="10000" onclick="hitung(this)"> Nasi Goreng Rp. 10.000
+  </label><br>
+  
+  <label>
+    <input type="checkbox" name="menu" value="20000" onclick="hitung(this)"> Nasi Bakar Rp. 20.000
+  </label><br>
+  
+  <label>
+    <input type="checkbox" name="menu" value="12000" onclick="hitung(this)"> Telur Dadar Rp. 12.000
+  </label><br><br>
+
+  <strong>Total Bayar: Rp. <input type="text" id="total" value="0" readonly></strong>
+</body>
+</html>

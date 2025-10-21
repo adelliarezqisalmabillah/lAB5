@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Validasi Form</title>
+  <script>
+    function validasiForm() {
+      let nama = document.forms["myForm"]["nama"].value;
+      let email = document.forms["myForm"]["email"].value;
+      let umur = document.forms["myForm"]["umur"].value;
+
+      // Validasi Nama
+      if (nama === "") {
+        alert("Nama harus diisi!");
+        return false;
+      }
+
+      // Validasi Email
+      let polaEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!polaEmail.test(email)) {
+        alert("Format email tidak valid!");
+        return false;
+      }
+
+      // Validasi Umur
+      if (umur === "" || isNaN(umur) || umur <= 0) {
+        alert("Umur harus berupa angka positif!");
+        return false;
+      }
+
+      alert("Form berhasil dikirim!");
+      return true;
+    }
+  </script>
+</head>
+<body>
+  <h2>Formulir Pendaftaran</h2>
+
+  <form name="myForm" onsubmit="return validasiForm()">
+    <label>Nama:</label><br>
+    <input type="text" name="nama"><br><br>
+
+    <label>Email:</label><br>
+    <input type="text" name="email"><br><br>
+
+    <label>Umur:</label><br>
+    <input type="text" name="umur"><br><br>
+
+    <input type="submit" value="Kirim">
+    <input type="reset" value="Reset">
+  </form>
+</body>
+</html>
